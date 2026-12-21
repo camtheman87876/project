@@ -1,0 +1,15 @@
+"""Plugin template. Copy to plugins/my_tool.py (no leading underscore, .py extension)."""
+
+NAME = "My Tool"                 # shown in the sidebar
+CATEGORY = "Defense"             # groups tools in the sidebar
+DESCRIPTION = "One sentence on what this tool does."
+
+# Each field becomes an input box. type: text | password | file | dir | int | choice
+FIELDS = [
+    {"name": "target", "label": "Input", "type": "text", "default": ""},
+]
+
+
+def run(target):
+    """Receives one keyword argument per field name. Return a string (shown in the output pane)."""
+    return f"You entered: {target}"
